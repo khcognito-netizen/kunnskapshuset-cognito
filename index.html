@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunnskapshuset Cognito AS – Når læring skal engasjere</title>
+<meta name="description" content="Kunnskapshuset Cognito AS er en familiebedrift i Åmli som utvikler informerende og lærerike kunnskapsspill. Vårt første spill er Bibelquiz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kunnskapshuset-cognito.no/">
+<meta property="og:title" content="Kunnskapshuset Cognito AS">
+<meta property="og:description" content="Når læring skal engasjere. Vi utvikler informerende og lærerike kunnskapsspill.">
+<meta property="og:image" content="https://kunnskapshuset-cognito.no/logo.webp">
+<link rel="canonical" href="https://kunnskapshuset-cognito.no/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4C24 8 14 10 8 10v20c0 16 10 26 24 32 14-6 24-16 24-32V10c-6 0-16-2-24-6z' fill='%230F1E2C'/%3E%3Cpath d='M26 44V30M26 30c2-8 8-14 12-16-1 6-4 12-12 16z' stroke='%23C9A98C' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0F1E2C;
+    --navy-2: #1B2F42;
+    --brun: #725E4F;
+    --brun-lys: #EFE8E1;
+    --bg: #FFFFFF;
+    --flate: #F7F4F0;
+    --tekst: #1F2933;
+    --dempet: #5E6873;
+    --linje: #E6E0D8;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--tekst); font-family: "Inter", system-ui, sans-serif; font-size: 17px; line-height: 1.7; }
+  a { color: var(--brun); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+  h1, h2, h3 { font-family: "Rubik", system-ui, sans-serif; color: var(--navy); line-height: 1.15; margin: 0; }
+
+  /* Topp */
+  .topp { border-bottom: 1px solid var(--linje); background: #fff; position: sticky; top: 0; z-index: 10; }
+  .topp .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+  .topp img { height: 52px; width: auto; display: block; }
+  nav a { margin-left: 30px; color: var(--navy); text-decoration: none; font-weight: 500; font-size: 15px; }
+  nav a:hover { color: var(--brun); }
+
+  /* Hero */
+  .hero { background: var(--navy); color: #fff; padding: 110px 0 120px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; right: -120px; top: -80px; width: 520px; height: 620px; border: 2px solid rgba(201, 169, 140, .18); border-radius: 0 0 260px 260px / 0 0 320px 320px; }
+  .hero .etikett { color: #C9A98C; }
+  .hero h1 { color: #fff; font-size: clamp(42px, 6.4vw, 72px); font-weight: 600; letter-spacing: -.01em; max-width: 14ch; margin: 18px 0 26px; }
+  .hero h1 span { color: #C9A98C; }
+  .hero p { font-family: "Source Serif 4", Georgia, serif; font-size: 21px; line-height: 1.6; color: #D5DCE3; max-width: 32em; margin: 0 0 40px; }
+  .knapper { display: flex; flex-wrap: wrap; gap: 14px; }
+  .knapp { display: inline-block; padding: 14px 26px; border-radius: 4px; font-weight: 600; font-size: 15.5px; text-decoration: none; transition: background .2s, color .2s; }
+  .knapp.fylt { background: #C9A98C; color: var(--navy); }
+  .knapp.fylt:hover { background: #fff; }
+  .knapp.ramme { border: 1.5px solid rgba(255, 255, 255, .4); color: #fff; }
+  .knapp.ramme:hover { border-color: #fff; }
+
+  .etikett { font-family: "Rubik", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--brun); }
+
+  section { padding: 100px 0; }
+  section.flate { background: var(--flate); }
+  .to-kol { display: grid; grid-template-columns: 1fr 1.25fr; gap: 72px; align-items: start; }
+  h2 { font-size: clamp(32px, 4.2vw, 44px); font-weight: 600; margin: 14px 0 0; }
+  .ledetekst { font-family: "Source Serif 4", Georgia, serif; font-size: 20px; color: var(--tekst); margin: 0 0 20px; }
+  .brodtekst p { color: var(--dempet); margin: 0 0 18px; }
+
+  /* Hva vi gjør */
+  .omrader { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 56px; }
+  .omrade { background: #fff; border: 1px solid var(--linje); border-top: 3px solid var(--brun); padding: 32px 28px; }
+  .omrade .ikon { width: 44px; height: 44px; color: var(--navy); margin-bottom: 18px; }
+  .omrade h3 { font-size: 20px; font-weight: 600; margin-bottom: 10px; }
+  .omrade p { color: var(--dempet); font-size: 15.5px; margin: 0; }
+
+  /* Produkt */
+  .produkt { display: grid; grid-template-columns: 300px 1fr; gap: 64px; align-items: center; margin-top: 56px; }
+  .produkt .bilde { background: var(--brun-lys); padding: 40px 30px; text-align: center; }
+  .produkt img { width: 100%; max-width: 220px; height: auto; filter: drop-shadow(0 18px 24px rgba(15, 30, 44, .22)); }
+  .produkt h3 { font-size: 32px; font-weight: 600; margin: 10px 0 14px; }
+  .produkt p { color: var(--dempet); margin: 0 0 16px; }
+  .maalgrupper { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 30px; padding: 0; list-style: none; }
+  .maalgrupper li { background: #fff; border: 1px solid var(--linje); padding: 6px 14px; font-size: 14px; color: var(--navy); }
+  .lenker { display: flex; flex-wrap: wrap; gap: 14px; }
+  .knapp.mork { background: var(--navy); color: #fff; }
+  .knapp.mork:hover { background: var(--brun); }
+  .knapp.lys { border: 1.5px solid var(--navy); color: var(--navy); }
+  .knapp.lys:hover { background: var(--navy); color: #fff; }
+
+  /* Kontakt */
+  .kontakt-kort { background: var(--navy); color: #fff; padding: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .kontakt-kort h2 { color: #fff; margin: 12px 0 16px; }
+  .kontakt-kort .etikett { color: #C9A98C; }
+  .kontakt-kort p { color: #D5DCE3; margin: 0; }
+  .kontakt-liste { list-style: none; padding: 0; margin: 0; }
+  .kontakt-liste li { padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, .14); }
+  .kontakt-liste li:first-child { padding-top: 0; }
+  .kontakt-liste small { display: block; font-size: 12.5px; letter-spacing: .14em; text-transform: uppercase; color: #9FB0C0; }
+  .kontakt-liste a, .kontakt-liste span { color: #fff; text-decoration: none; font-size: 18px; }
+  .kontakt-liste a:hover { color: #C9A98C; }
+
+  footer { padding: 40px 0 48px; font-size: 14px; color: var(--dempet); border-top: 1px solid var(--linje); }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 28px; }
+  footer img { height: 40px; width: auto; }
+  footer a { color: var(--dempet); }
+
+  @media (max-width: 860px) {
+    nav { display: none; }
+    .topp .wrap { height: 70px; }
+    .topp img { height: 42px; }
+    .hero { padding: 72px 0 80px; }
+    .hero::after { display: none; }
+    section { padding: 68px 0; }
+    .to-kol, .produkt, .kontakt-kort { grid-template-columns: 1fr; gap: 32px; }
+    .omrader { grid-template-columns: 1fr; }
+    .produkt .bilde { padding: 32px; }
+    .produkt img { max-width: 160px; }
+    .kontakt-kort { padding: 36px 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topp">
+  <div class="wrap">
+    <a href="/" aria-label="Kunnskapshuset Cognito AS – til forsiden"><img src="logo.webp" alt="Kunnskapshuset Cognito AS – Når læring skal engasjere" width="1200" height="364"></a>
+    <nav>
+      <a href="#om-oss">Om oss</a>
+      <a href="#hva-vi-gjor">Hva vi gjør</a>
+      <a href="#bibelquiz">Bibelquiz</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="etikett">Kunnskapshuset Cognito AS</div>
+    <h1>Når læring skal <span>engasjere.</span></h1>
+    <p>Vi er en familiebedrift i Åmli som lager informerende og lærerike spill – spill som samler folk rundt bordet og gjør det morsomt å lære noe nytt.</p>
+    <div class="knapper">
+      <a class="knapp fylt" href="#bibelquiz">Se vårt første spill</a>
+      <a class="knapp ramme" href="#om-oss">Om oss</a>
+    </div>
+  </div>
+</div>
+
+<section id="om-oss">
+  <div class="wrap to-kol">
+    <div>
+      <div class="etikett">Om oss</div>
+      <h2>En familiebedrift med kunnskap i sentrum.</h2>
+    </div>
+    <div class="brodtekst">
+      <p class="ledetekst">Kunnskapshuset Cognito AS ble etablert for å utvikle kunnskapsspill og formidle informasjon på en måte som engasjerer.</p>
+      <p>Vi holder til i Selåsvatn i Åmli kommune, og bygger opp en portefølje av kunnskaps- og læringsprodukter for ulike målgrupper – med innhold som kan brukes både fysisk og digitalt.</p>
+      <p>Vi har startet med spill. Målet er at hvert produkt skal være sosialt og underholdende, men også gi ny kunnskap som varer lenger enn selve spillkvelden.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hva-vi-gjor" class="flate">
+  <div class="wrap">
+    <div class="etikett">Hva vi gjør</div>
+    <h2>Tre områder vi jobber med.</h2>
+    <div class="omrader">
+      <div class="omrade">
+        <svg class="ikon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="6" width="20" height="28" rx="2"/><rect x="15" y="10" width="20" height="28" rx="2" fill="#F7F4F0"/><path d="M20 18h10M20 23h10M20 28h6"/></svg>
+        <h3>Kunnskapsspill</h3>
+        <p>Vi utvikler kunnskapsspill og andre læringsprodukter, med spørsmål som er strukturert etter tema og vanskelighetsgrad.</p>
+      </div>
+      <div class="omrade">
+        <svg class="ikon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10h13a3 3 0 0 1 3 3v22a3 3 0 0 0-3-3H6z"/><path d="M38 10H25a3 3 0 0 0-3 3v22a3 3 0 0 1 3-3h13z"/></svg>
+        <h3>Formidling</h3>
+        <p>Vi formidler informasjon og kunnskap gjennom både trykte og digitale formater – tilpasset hvordan folk faktisk lærer.</p>
+      </div>
+      <div class="omrade">
+        <svg class="ikon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 37s-13-7.5-13-17a7 7 0 0 1 13-3.6A7 7 0 0 1 35 20c0 9.5-13 17-13 17z"/></svg>
+        <h3>Samfunnsnytte</h3>
+        <p>Over tid ønsker vi også å ta del i prosjekter med samfunnsnyttige formål og bistandsarbeid.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bibelquiz">
+  <div class="wrap">
+    <div class="etikett">Vårt første spill</div>
+    <h2>Bibelquiz – KHC Nordic Pocketserie.</h2>
+    <div class="produkt">
+      <div class="bilde">
+        <img src="https://bibelspillet.no/eske.webp" alt="Esken til Bibelquiz" width="440" height="608" loading="lazy">
+      </div>
+      <div>
+        <h3>Et kunnskapsspill i lommeformat</h3>
+        <p>Bibelquiz har 280 spørsmål og svar fordelt på 70 kort, og hvert svar har en bibelhenvisning. Spillet er lite nok til å ta med overalt – til familiekvelden, leiren, bibelgruppen eller hytta.</p>
+        <p>Bibelquiz er første utgivelse i KHC Nordic Pocketserie, vårt merkenavn for kunnskapsspill i lommeformat.</p>
+        <ul class="maalgrupper">
+          <li>Familier</li>
+          <li>Skoler og organisasjoner</li>
+          <li>Menigheter og bibelgrupper</li>
+          <li>Lag og foreninger</li>
+          <li>Vennegjenger</li>
+        </ul>
+        <div class="lenker">
+          <a class="knapp mork" href="https://bibelspillet.no/">Forhåndsbestill Bibelquiz</a>
+          <a class="knapp lys" href="https://khcnordic.no/">Om KHC Nordic Pocketserie</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="flate">
+  <div class="wrap">
+    <div class="kontakt-kort">
+      <div>
+        <div class="etikett">Kontakt</div>
+        <h2>Ta gjerne kontakt.</h2>
+        <p>Har du spørsmål om spillene våre, ønsker å samarbeide eller vil bestille til skole, menighet eller organisasjon? Vi hører gjerne fra deg.</p>
+      </div>
+      <ul class="kontakt-liste">
+        <li><small>Daglig leder</small><span>Håkon Mjønes</span></li>
+        <li><small>E-post</small><a href="mailto:haakon@khcnordic.no">haakon@khcnordic.no</a></li>
+        <li><small>Telefon</small><a href="tel:+4794297768">+47 942 97 768</a></li>
+        <li><small>Adresse</small><span>Simonstad 102, 4868 Selåsvatn</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.webp" alt="Kunnskapshuset Cognito AS" width="1200" height="364" loading="lazy">
+    <span>Kunnskapshuset Cognito AS · Org.nr. <a href="https://virksomhet.brreg.no/nb/oppslag/enheter/937493096">937 493 096</a> · Åmli kommune</span>
+  </div>
+</footer>
+
+</body>
+</html>
